@@ -1,0 +1,1 @@
+I maintain a trading bot that processes trading signals, applies strategy and risk filters, and sends status updates. I’m improving its reliability, signal handling, and reporting so it can be easier to monitor and maintain. The project is still under active development, and I don’t have public usage or download figures to report yet.
